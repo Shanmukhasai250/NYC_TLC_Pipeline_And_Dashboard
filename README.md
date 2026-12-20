@@ -36,7 +36,8 @@ nyc-tlc-pipeline/
 |-- themes/                  # Custom Power BI dark theme JSON
 |-- docker-compose.yml       # Containerized stack definition
 |-- nyc_tlc_dashboard.pbix   # 4-page interactive Power BI report
-|-- README.md```
+`-- README.md
+```
 
 ## Business Questions Answered
 
