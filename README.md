@@ -36,25 +36,25 @@ An end-to-end data engineering and business intelligence platform built to inges
 
 nyc-tlc-pipeline/
 
-├── airflow/                 # Airflow DAGs \& orchestration config
+â”œâ”€â”€ airflow/                 # Airflow DAGs \& orchestration config
 
-├── dashboard\_backgrounds/   # Custom dark-mode SVG backgrounds for Power BI
+â”œâ”€â”€ dashboard\_backgrounds/   # Custom dark-mode SVG backgrounds for Power BI
 
-├── data/                    # Local raw/staged NYC TLC trip data
+â”œâ”€â”€ data/                    # Local raw/staged NYC TLC trip data
 
-├── postgres/                # PostgreSQL init/config files
+â”œâ”€â”€ postgres/                # PostgreSQL init/config files
 
-├── scripts/                 # PySpark transformation \& processing scripts
+â”œâ”€â”€ scripts/                 # PySpark transformation \& processing scripts
 
-├── sql/                     # Warehouse schema, tables \& analytical views
+â”œâ”€â”€ sql/                     # Warehouse schema, tables \& analytical views
 
-├── themes/                  # Custom Power BI dark theme JSON
+â”œâ”€â”€ themes/                  # Custom Power BI dark theme JSON
 
-├── docker-compose.yml       # Containerized stack definition
+â”œâ”€â”€ docker-compose.yml       # Containerized stack definition
 
-├── nyc\_tlc\_dashboard.pbix   # 4-page interactive Power BI report
+â”œâ”€â”€ nyc\_tlc\_dashboard.pbix   # 4-page interactive Power BI report
 
-└── README.md
+â””â”€â”€ README.md
 
 
 
@@ -70,7 +70,7 @@ nyc-tlc-pipeline/
 
 \- \*\*When does NYC Yellow Taxi demand peak across a 24-hour cycle, and how does that rhythm differ by borough?\*\*
 
-&#x20; - Answered via `public.agg\_daily\_demand` and `public.vw\_peak\_demand\_by\_borough`, tracking hourly pickup distribution and ranking peak hours (`18:00–20:00` evening peaks in Manhattan).
+&#x20; - Answered via `public.agg\_daily\_demand` and `public.vw\_peak\_demand\_by\_borough`, tracking hourly pickup distribution and ranking peak hours (`18:00â€“20:00` evening peaks in Manhattan).
 
 \- \*\*How do daily trip volumes and total revenue trend over time from 2025 onward?\*\*
 
@@ -124,9 +124,9 @@ nyc-tlc-pipeline/
 
 Raw NYC TLC Yellow Taxi Trip Data (Monthly Parquet / CSV Files)
 
-&#x20;       │
+&#x20;       â”‚
 
-&#x20;       ▼
+&#x20;       â–¼
 
 \[ Apache Airflow (Docker) ]
 
@@ -136,9 +136,9 @@ Raw NYC TLC Yellow Taxi Trip Data (Monthly Parquet / CSV Files)
 
 &#x20; - Ensures idempotent, re-runnable incremental monthly loads
 
-&#x20;       │
+&#x20;       â”‚
 
-&#x20;       ▼
+&#x20;       â–¼
 
 \[ Apache Spark / PySpark (Docker) ]
 
@@ -152,9 +152,9 @@ Raw NYC TLC Yellow Taxi Trip Data (Monthly Parquet / CSV Files)
 
 &#x20; - Pre-aggregations into BI-ready fact grains
 
-&#x20;       │
+&#x20;       â”‚
 
-&#x20;       ▼
+&#x20;       â–¼
 
 \[ PostgreSQL (public schema warehouse) ]
 
@@ -164,9 +164,9 @@ Raw NYC TLC Yellow Taxi Trip Data (Monthly Parquet / CSV Files)
 
 &#x20; - Analytical SQL views (vw\_peak\_demand\_by\_borough, vw\_payment\_\*, etc.)
 
-&#x20;       │
+&#x20;       â”‚
 
-&#x20;       ▼
+&#x20;       â–¼
 
 \[ Power BI Desktop (4-Page Report) ]
 
@@ -284,13 +284,13 @@ Raw NYC TLC Yellow Taxi Trip Data (Monthly Parquet / CSV Files)
 
 \- \*\*Congestion Pricing Footprint:\*\* Congestion-zone trips (`is\_congestion\_trip = True`) generate \*\*$43.84M\*\* in congestion fees and represent the majority of recorded trip volume.
 
-\- \*\*Evening Peak Concentration:\*\* Manhattan dominates peak-hour pickup volume, peaking strongly during evening commute hours (\*\*18:00–20:00\*\*).
+\- \*\*Evening Peak Concentration:\*\* Manhattan dominates peak-hour pickup volume, peaking strongly during evening commute hours (\*\*18:00â€“20:00\*\*).
 
 
 
 ## Data Source & Dynamic Ingestion
 
-Raw NYC TLC Yellow Taxi trip files (`yellow_tripdata_YYYY-MM.parquet`, ~65–75 MB per month) are **not stored in this repository**.
+Raw NYC TLC Yellow Taxi trip files (`yellow_tripdata_YYYY-MM.parquet`, ~65â€“75 MB per month) are **not stored in this repository**.
 
 - **Source:** [NYC Taxi & Limousine Commission (TLC) Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 - **Why excluded from Git:** The pipeline dynamically fetches and processes new monthly partitions as they are released, tracking already-loaded months in `public.etl_loaded_months` so raw Parquet files are not pushed to repo
