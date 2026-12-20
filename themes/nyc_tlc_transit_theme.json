@@ -1,0 +1,207 @@
+﻿{
+  "name": "NYC TLC Midnight Transit",
+  "background": "#0B1220",
+  "foreground": "#E2E8F0",
+  "tableAccent": "#F5B700",
+  "dataColors": [
+    "#F5B700",
+    "#0EA5A4",
+    "#60A5FA",
+    "#FB923C",
+    "#A78BFA",
+    "#34D399",
+    "#94A3B8",
+    "#F43F5E"
+  ],
+  "good": "#0EA5A4",
+  "neutral": "#F5B700",
+  "bad": "#F43F5E",
+  "maximum": "#0EA5A4",
+  "center": "#F5B700",
+  "minimum": "#17233B",
+  "null": "#334155",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#F8FAFC"
+    },
+    "header": {
+      "fontFace": "Consolas",
+      "fontSize": 11,
+      "color": "#F5B700"
+    },
+    "callout": {
+      "fontFace": "Consolas",
+      "fontSize": 28,
+      "color": "#F8FAFC"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#94A3B8"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "visualHeader": [
+          {
+            "background": { "solid": { "color": "#070C16" } },
+            "foreground": { "solid": { "color": "#E2E8F0" } },
+            "border": { "solid": { "color": "#223252" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#0B1220" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#F8FAFC" } },
+            "fontSize": 26,
+            "fontFamily": "Consolas"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 10,
+            "fontFamily": "Consolas"
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10,
+            "gridlineColor": { "solid": { "color": "#1B2844" } },
+            "gridlineThickness": 1
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "Top",
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#223252" } },
+            "rowPadding": 4
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#F5B700" } },
+            "backColor": { "solid": { "color": "#070C16" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#E2E8F0" } },
+            "backColorPrimary": { "solid": { "color": "#111A2E" } },
+            "fontColorSecondary": { "solid": { "color": "#E2E8F0" } },
+            "backColorSecondary": { "solid": { "color": "#0B1220" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "total": [
+          {
+            "fontColor": { "solid": { "color": "#0EA5A4" } },
+            "backColor": { "solid": { "color": "#070C16" } },
+            "fontFamily": "Consolas"
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": true,
+            "gridVerticalColor": { "solid": { "color": "#1B2844" } },
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#1B2844" } }
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#F5B700" } },
+            "backColor": { "solid": { "color": "#070C16" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "rowHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#E2E8F0" } },
+            "backColor": { "solid": { "color": "#070C16" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#E2E8F0" } },
+            "backColorPrimary": { "solid": { "color": "#111A2E" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#E2E8F0" } },
+            "background": { "solid": { "color": "#0B1220" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 11
+          }
+        ],
+        "header": [{ "show": false }]
+      }
+    }
+  }
+}

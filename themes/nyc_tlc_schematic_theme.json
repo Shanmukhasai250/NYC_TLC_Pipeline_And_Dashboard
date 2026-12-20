@@ -1,0 +1,237 @@
+﻿{
+  "name": "NYC TLC Schematic Dark",
+  "background": "#18181C",
+  "foreground": "#E4E4E7",
+  "tableAccent": "#14B8A6",
+  "dataColors": [
+    "#14B8A6",
+    "#F59E0B",
+    "#38BDF8",
+    "#A78BFA",
+    "#F43F5E",
+    "#84CC16",
+    "#94A3B8",
+    "#E4E4E7"
+  ],
+  "good": "#14B8A6",
+  "neutral": "#F59E0B",
+  "bad": "#F43F5E",
+  "maximum": "#14B8A6",
+  "center": "#F59E0B",
+  "minimum": "#27272F",
+  "null": "#3F3F4B",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#F4F4F6"
+    },
+    "header": {
+      "fontFace": "Consolas",
+      "fontSize": 11,
+      "color": "#14B8A6"
+    },
+    "callout": {
+      "fontFace": "Consolas",
+      "fontSize": 28,
+      "color": "#F4F4F6"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#A1A1AA"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": { "solid": { "color": "#131317" } },
+            "foreground": { "solid": { "color": "#E4E4E7" } },
+            "border": { "solid": { "color": "#2A2A32" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#18181C" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#A1A1AA" } },
+            "fontSize": 10,
+            "fontFamily": "Consolas"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#71717A" } },
+            "fontSize": 9.5,
+            "fontFamily": "Consolas"
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#71717A" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#71717A" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10,
+            "gridlineColor": { "solid": { "color": "#26262E" } },
+            "gridlineThickness": 1
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "Top",
+            "color": { "solid": { "color": "#E4E4E7" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "scatterChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "color": { "solid": { "color": "#71717A" } },
+            "fontFamily": "Consolas",
+            "gridlineColor": { "solid": { "color": "#26262E" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "color": { "solid": { "color": "#71717A" } },
+            "fontFamily": "Consolas",
+            "gridlineColor": { "solid": { "color": "#26262E" } }
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#2A2A32" } },
+            "rowPadding": 4
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#14B8A6" } },
+            "backColor": { "solid": { "color": "#131317" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#E4E4E7" } },
+            "backColorPrimary": { "solid": { "color": "#1D1D22" } },
+            "fontColorSecondary": { "solid": { "color": "#E4E4E7" } },
+            "backColorSecondary": { "solid": { "color": "#18181C" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "total": [
+          {
+            "fontColor": { "solid": { "color": "#F59E0B" } },
+            "backColor": { "solid": { "color": "#131317" } },
+            "fontFamily": "Consolas"
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": true,
+            "gridVerticalColor": { "solid": { "color": "#26262E" } },
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#26262E" } }
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#F59E0B" } },
+            "backColor": { "solid": { "color": "#131317" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "rowHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#E4E4E7" } },
+            "backColor": { "solid": { "color": "#131317" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#E4E4E7" } },
+            "backColorPrimary": { "solid": { "color": "#1D1D22" } },
+            "fontFamily": "Consolas",
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#E4E4E7" } },
+            "background": { "solid": { "color": "#18181C" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 11
+          }
+        ],
+        "header": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+﻿{
+  "name": "NYC Yellow Cab Editorial",
+  "background": "#121210",
+  "foreground": "#F5F2EA",
+  "tableAccent": "#F7B801",
+  "dataColors": [
+    "#F7B801",
+    "#2BB6A8",
+    "#E5E0D5",
+    "#E07A5F",
+    "#6B9AC4",
+    "#A8A395",
+    "#81B29A",
+    "#C98A00"
+  ],
+  "good": "#2BB6A8",
+  "neutral": "#F7B801",
+  "bad": "#E07A5F",
+  "maximum": "#F7B801",
+  "center": "#C98A00",
+  "minimum": "#23211A",
+  "null": "#3D3A30",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI", "fontSize": 13, "color": "#F5F2EA" },
+    "header": { "fontFace": "Segoe UI", "fontSize": 11, "color": "#F7B801" },
+    "callout": { "fontFace": "Segoe UI", "fontSize": 28, "color": "#F5F2EA" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 11, "color": "#A8A395" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#121210" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#F5F2EA" } }, "fontSize": 26, "fontFamily": "Segoe UI" }],
+        "categoryLabels": [{ "show": false }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [{ "color": { "solid": { "color": "#A8A395" } }, "gridlineShow": false }],
+        "valueAxis": [{ "color": { "solid": { "color": "#A8A395" } }, "gridlineColor": { "solid": { "color": "#2D2B24" } } }],
+        "legend": [{ "position": "Top", "color": { "solid": { "color": "#F5F2EA" } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{ "gridVertical": false, "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#2D2B24" } } }],
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#F7B801" } }, "backColor": { "solid": { "color": "#121210" } } }],
+        "values": [{
+          "fontColorPrimary": { "solid": { "color": "#F5F2EA" } },
+          "backColorPrimary": { "solid": { "color": "#1A1916" } },
+          "fontColorSecondary": { "solid": { "color": "#F5F2EA" } },
+          "backColorSecondary": { "solid": { "color": "#151411" } }
+        }]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#F7B801" } }, "backColor": { "solid": { "color": "#121210" } } }],
+        "rowHeaders": [{ "fontColor": { "solid": { "color": "#F5F2EA" } }, "backColor": { "solid": { "color": "#121210" } } }],
+        "values": [{ "fontColorPrimary": { "solid": { "color": "#F5F2EA" } }, "backColorPrimary": { "solid": { "color": "#1A1916" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{ "fontColor": { "solid": { "color": "#F5F2EA" } }, "background": { "solid": { "color": "#121210" } } }],
+        "header": [{ "show": false }]
+      }
+    }
+  }
+}

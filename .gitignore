@@ -1,0 +1,22 @@
+# Raw / staged NYC TLC Parquet & CSV files
+data/*.parquet
+data/*.csv
+data/raw/
+data/staging/
+
+# Python / PySpark / Airflow
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+logs/
+airflow.db
+
+# Docker / Postgres local volumes (if any)
+pgdata/
+
+# OS & Power BI temp files
+.DS_Store
+Thumbs.db
+*.pbix.tmp
