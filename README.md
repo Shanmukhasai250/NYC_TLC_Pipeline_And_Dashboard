@@ -35,6 +35,8 @@ nyc-tlc-pipeline/
 |-- sql/                     # Warehouse schema, tables & analytical views
 |-- themes/                  # Custom Power BI dark theme JSON
 |-- docker-compose.yml       # Containerized stack definition
+|-- nyc_tlc_dashboard.pbix   # 4-page interactive Power BI report
+|-- README.md```
 
 ## Business Questions Answered
 
@@ -93,9 +95,8 @@ Raw NYC TLC Yellow Taxi Trip Data (Monthly Parquet / CSV Files)
 [ Power BI Desktop (4-Page Report) ]
   - Demand & Peak Hours  |  Borough Heatmap
   - Top Corridors        |  Tolls & Tips
-  - Custom dark-mode SVG frames with transparent visual overlays
-|-- nyc_tlc_dashboard.pbix   # 4-page interactive Power BI report
-`-- README.md
+  - Custom dark-mode SVG frames with transparent visual overlays```
+
 
 ---
 
